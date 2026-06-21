@@ -1,0 +1,6 @@
+{
+  "name": "SclConnect",
+  "description": "Complete School/College ERP System with mobile student/parent portal and administration backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
